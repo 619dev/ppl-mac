@@ -145,14 +145,14 @@ export function clearGroupSenderKeys(groupId: string) {
  * Remove ALL sender keys across all groups (when own identity keys change).
  * All previously distributed sender keys become undecryptable with the new key pair.
  */
-export function clearAllSenderKeys() {
+export function clearAllSenderKeys(account = currentAccount()) {
   senderKeyCache = []
-  const account = currentAccount()
   if (account) {
     persistence = persistence.catch(() => {}).then(() => deleteSecureSecret(account, SK_SECRET_NAME))
     void persistence.catch(err => console.warn('[GroupCrypto] Sender key deletion failed:', err))
   }
   localStorage.removeItem(SK_STORAGE_KEY)
+  return persistence
 }
 
 /**

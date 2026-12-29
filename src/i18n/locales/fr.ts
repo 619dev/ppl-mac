@@ -1,4 +1,10 @@
 export const fr: Record<string, string> = {
+  'auth.repair_device': "Connectez-vous sur l’appareil de réinitialisation. En cas de perte, demandez une nouvelle réinitialisation à l’administrateur.",
+  'chat.group_attachment_limit': "Chaque pièce jointe chiffrée est limitée à 64 Mio.",
+  'chat.open_encrypted_attachment': "Ouvrir la pièce jointe chiffrée",
+  'profile.presentation_unlock_reminder': "L’apparence du texte est verrouillée. Saisissez ici son mot de passe pour la déverrouiller.",
+  'profile.presentation_reminder_close': "Fermer le rappel",
+  'profile.presentation_reminder_opt_out': "Ne plus me le rappeler",
   'app.name': 'PaperPhoneLite', 'auth.login': 'Connexion', 'auth.register': 'Inscription',
   'auth.username': "Nom d'utilisateur", 'auth.password': 'Mot de passe', 'auth.nickname': 'Surnom',
   'auth.confirm_password': 'Confirmer le mot de passe', 'auth.has_account': 'Déjà un compte ?',

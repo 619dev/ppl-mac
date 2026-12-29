@@ -1,4 +1,10 @@
 export const ja: Record<string, string> = {
+  'auth.repair_device': "リセットを完了した端末でログインしてください。紛失時は管理者に再リセットを依頼してください。",
+  'chat.group_attachment_limit': "暗号化された添付ファイルは各 64 MiB までです。",
+  'chat.open_encrypted_attachment': "暗号化された添付ファイルを開く",
+  'profile.presentation_unlock_reminder': "テキスト外観がロックされています。ここでテキスト外観のパスワードを入力してロックを解除してください。",
+  'profile.presentation_reminder_close': "通知を閉じる",
+  'profile.presentation_reminder_opt_out': "次回から表示しない",
   'app.name': 'PaperPhoneLite', 'auth.login': 'ログイン', 'auth.register': '新規登録',
   'auth.username': 'ユーザー名', 'auth.password': 'パスワード', 'auth.nickname': 'ニックネーム',
   'auth.confirm_password': 'パスワード確認', 'auth.has_account': 'アカウントをお持ちの場合',

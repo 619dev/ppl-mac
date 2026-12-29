@@ -18,7 +18,7 @@ export default function PrivacyPolicy({ onBack }: { onBack?: () => void }) {
           <h2 className="privacy-hero-title">PaperPhoneLite</h2>
           <p className="privacy-hero-subtitle">{zh ? '隐私声明' : 'Privacy Policy'}</p>
         </div>
-        <div className="privacy-updated">{zh ? '生效及更新日期：2026年11月20日' : 'Effective and updated: November 20, 2026'}</div>
+        <div className="privacy-updated">{zh ? '生效及更新日期：2026年12月30日' : 'Effective and updated: December 30, 2026'}</div>
 
         <Section icon={<Eye size={20} />} title={zh ? '1. 适用范围与责任主体' : '1. Scope and Data Controller'}>
           <p>{zh
@@ -43,17 +43,23 @@ export default function PrivacyPolicy({ onBack }: { onBack?: () => void }) {
 
         <Section icon={<Lock size={20} />} title={zh ? '3. 消息加密与限制' : '3. Message Encryption and Limits'}>
           <p>{zh
-            ? '3.1.8 私聊使用 X25519 密钥协商、XSalsa20-Poly1305 加密与 Ed25519 签名；签名群聊使用 Sender Key 并按成员变化轮换密钥，群消息签名验证依赖服务端公布的身份公钥。当前发送路径未启用 ML-KEM。身份私钥和 Sender Key 保存在本地设备，服务器存储并转发密文。可选的“消息隐私”密码在新私聊消息的端到端加密前增加一层本地加密，密码不会上传或自动同步。'
-            : 'In 3.1.8, private chats use X25519 key agreement, XSalsa20-Poly1305 encryption, and Ed25519 signatures; signed groups use Sender Keys rotated with membership changes and rely on server-published identity keys for signature verification. The current sending path does not enable ML-KEM. Identity private keys and Sender Keys stay on local devices while the server stores and relays ciphertext. The optional “message privacy” password adds local encryption before end-to-end encryption of new private messages and is never uploaded or automatically synchronized.'}</p>
+            ? '3.2.0 私聊使用 X25519 密钥协商、XSalsa20-Poly1305 加密与 Ed25519 签名；签名群聊使用 Sender Key 并按成员变化轮换密钥，群消息签名验证依赖服务端公布的身份公钥。当前发送路径未启用 ML-KEM。身份私钥和 Sender Key 保存在本地设备，服务器存储并转发密文。可选的“消息隐私”密码在新私聊消息的端到端加密前增加一层本地加密，密码不会上传或自动同步。'
+            : 'In 3.2.0, private chats use X25519 key agreement, XSalsa20-Poly1305 encryption, and Ed25519 signatures; signed groups use Sender Keys rotated with membership changes and rely on server-published identity keys for signature verification. The current sending path does not enable ML-KEM. Identity private keys and Sender Keys stay on local devices while the server stores and relays ciphertext. The optional “message privacy” password adds local encryption before end-to-end encryption of new private messages and is never uploaded or automatically synchronized.'}</p>
           <p>{zh
             ? '端到端加密不隐藏账号关系、群成员、时间、消息类型、大小和投递状态等运行所需元数据，也不能保护已被控制的设备、截图、收件人保存或转发的内容。安全号码应由通信双方独立核对。'
             : 'End-to-end encryption does not conceal operational metadata such as account relationships, group membership, time, message type, size, or delivery status, and cannot protect a compromised device, screenshots, or content saved or forwarded by a recipient. Participants should independently verify safety numbers.'}</p>
+          <p>{zh
+            ? '启用管理后台后，运营者可以查看用户名、注册时间、最近在线时间、群名和人数，修复单向好友关系或重置单个账号的身份密钥。重置会撤销该账号所有会话，旧消息可能无法解密。请在选定设备上重新登录，并与好友重新核对安全号码。'
+            : 'When the administration console is enabled, operators can view usernames, registration and last online times, group names and member counts. They can repair one-sided friendships or reset an account’s identity keys. A reset revokes all sessions for that account and may make older messages unreadable. Sign in again on your chosen device and verify safety numbers with contacts.'}</p>
+          <p>{zh
+            ? '3.2.0 在上传前加密群聊图片、视频、语音和文档，每件最多 64 MiB。私聊附件、头像和旧文件不受这项加密保护。'
+            : 'Version 3.2.0 encrypts group images, videos, voice notes and documents before upload (64 MiB each). This protection excludes private attachments, avatars and older files.'}</p>
         </Section>
 
         <Section icon={<Server size={20} />} title={zh ? '4. 文件与数据存储' : '4. Files and Data Storage'}>
           <p>{zh
-            ? '上传的图片、视频、语音和文档保存在您选择服务器的持久卷中，由 Rust 服务端传输，单文件上限为 500MB；用户头像和群头像标记为永久文件，普通聊天附件标记为临时文件，实际清理和保留策略由服务端决定。本项目不使用 Cloudflare R2。客户端在本地数据库和缓存中保存登录状态、设置、联系人、群组、消息及媒体缓存；macOS 身份私钥由系统钥匙串保护。本地媒体缓存保存原始字节，服务器附件过期后，已缓存副本仍可能留在设备上，直到用户清理缓存。服务器运营者负责存储位置、备份、访问控制和保留期限。'
-            : 'Uploaded images, video, voice, and documents remain on the selected server’s persistent volume and are transferred by the Rust server, with a 500MB per-file limit. User and group avatars are marked as permanent files, while ordinary chat attachments are marked as temporary; actual cleanup and retention are controlled by the server. The project does not use Cloudflare R2. The client stores login state, settings, contacts, groups, messages, and media in local databases and caches; macOS identity private keys are protected by Keychain. The local media cache stores original bytes. Cached copies may remain after server attachments expire until the user clears the cache. The server operator is responsible for storage location, backups, access control, and retention.'}</p>
+            ? '上传的图片、视频、语音和文档保存在您选择服务器的持久卷中，由 Rust 服务端传输，请求上限为 500 MiB；用户头像和群头像标记为永久文件，普通聊天附件标记为临时文件，实际清理和保留策略由服务端决定。本项目不使用 Cloudflare R2。客户端在本地数据库和缓存中保存登录状态、设置、联系人、群组、消息及媒体缓存；macOS 身份私钥由系统钥匙串保护。本地媒体缓存保存原始字节，服务器附件过期后，已缓存副本仍可能留在设备上，直到用户清理缓存。服务器运营者负责存储位置、备份、访问控制和保留期限。'
+            : 'Uploaded images, video, voice, and documents remain on the selected server’s persistent volume and are transferred by the Rust server, with a 500 MiB request limit. User and group avatars are marked as permanent files, while ordinary chat attachments are marked as temporary; actual cleanup and retention are controlled by the server. The project does not use Cloudflare R2. The client stores login state, settings, contacts, groups, messages, and media in local databases and caches; macOS identity private keys are protected by Keychain. The local media cache stores original bytes. Cached copies may remain after server attachments expire until the user clears the cache. The server operator is responsible for storage location, backups, access control, and retention.'}</p>
         </Section>
 
         <Section icon={<Network size={20} />} title={zh ? '5. Tor 网络' : '5. Tor Network'}>

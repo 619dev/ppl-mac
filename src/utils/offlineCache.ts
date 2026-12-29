@@ -50,7 +50,6 @@ function collectMediaUrls(value: unknown, urls: Set<string>, depth = 0): void {
 }
 
 export async function cacheMediaIn(value: unknown): Promise<void> {
-  if (window.location.protocol !== 'file:' && typeof caches === 'undefined') return
   const urls = new Set<string>()
   collectMediaUrls(value, urls)
   if (urls.size === 0) return

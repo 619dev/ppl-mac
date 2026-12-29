@@ -1,4 +1,10 @@
 export const ru: Record<string, string> = {
+  'auth.repair_device': "Войдите с устройства, на котором завершён сброс. При его утрате попросите администратора снова сбросить ключи.",
+  'chat.group_attachment_limit': "Размер каждого зашифрованного вложения ограничен 64 МиБ.",
+  'chat.open_encrypted_attachment': "Открыть зашифрованное вложение",
+  'profile.presentation_unlock_reminder': "Оформление текста заблокировано. Введите здесь пароль оформления текста, чтобы его разблокировать.",
+  'profile.presentation_reminder_close': "Закрыть напоминание",
+  'profile.presentation_reminder_opt_out': "Больше не напоминать",
   'app.name': 'PaperPhoneLite', 'auth.login': 'Войти', 'auth.register': 'Регистрация',
   'auth.username': 'Имя пользователя', 'auth.password': 'Пароль', 'auth.nickname': 'Никнейм',
   'auth.confirm_password': 'Подтвердите пароль', 'auth.has_account': 'Уже есть аккаунт?',

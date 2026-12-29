@@ -1,4 +1,10 @@
 export const en: Record<string, string> = {
+  'chat.group_attachment_limit': "Each encrypted attachment can be up to 64 MiB.",
+  'chat.open_encrypted_attachment': "Open encrypted attachment",
+  'profile.presentation_reminder_opt_out': "Don’t remind me again",
+  'profile.presentation_reminder_close': "Dismiss reminder",
+  'profile.presentation_unlock_reminder': "Text appearance is locked. Enter your text appearance password here to unlock it.",
+  'auth.repair_device': "Sign in on the device that completed the reset. If lost, ask the administrator for another reset.",
   'app.name': 'PaperPhoneLite',
   'auth.login': 'Log In',
   'auth.register': 'Sign Up',

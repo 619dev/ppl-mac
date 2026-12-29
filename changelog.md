@@ -1,5 +1,17 @@
 # Changelog / 更新日志
 
+## 3.2.0 — 2026-12-30
+
+- 群聊图片、视频、语音和文档在上传前加密，每件上限 64 MiB。群发送密钥改为按需发布。私聊附件、头像及旧文件不在这项保护范围内。
+- 管理员重置身份密钥后，所有设备会话失效。请用选定设备重新登录，并与好友重新核对安全号码。旧消息可能无法解密。
+- 重连时复用本地媒体，关闭最后一个查看窗口后取消未完成的下载。文本外观锁定后，请到「个人信息 → 消息隐私」手动解锁。
+- 请同步升级至 3.2.0 服务端和客户端。Lite 继续使用单服 Tor，保留语音消息，无朋友圈、时间线、跨服和音视频通话。
+
+- Group images, videos, voice notes and documents are encrypted before upload, with a 64 MiB limit per attachment. Group senders publish keys on demand. Private attachments, avatars and older files are outside this protection.
+- An administrator’s identity reset signs out all devices. Sign in again on your chosen device and verify safety numbers with contacts. Older messages may become unreadable.
+- Reconnecting reuses cached media. Closing the last viewer cancels an unfinished download. Unlock text appearance manually in Profile → Message privacy.
+- Upgrade the server and clients together to 3.2.0. Lite uses a single Tor server and supports voice notes. Social feeds, timelines, federation and calls remain excluded.
+
 ## 3.1.8 — 2026-11-26
 
 - 同步上游 PaperPhoneLite 3.1.8 公用客户端（`db9fb80`）。聊天控件、验证标记、群消息状态、二维码和设置采用 Lucide 图标。聊天继续支持表情、最近使用的表情和贴纸。macOS Lite 保留私聊、群聊和联系人，仍无朋友圈、时间线或「发现」页面。

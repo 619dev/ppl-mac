@@ -1,4 +1,10 @@
 export const zh: Record<string, string> = {
+  'chat.group_attachment_limit': "每个加密附件最多 64 MiB。",
+  'chat.open_encrypted_attachment': "打开加密附件",
+  'profile.presentation_reminder_opt_out': "下次不再提示",
+  'profile.presentation_reminder_close': "关闭提示",
+  'profile.presentation_unlock_reminder': "检测到您未解锁文本外观，在这里输入文本外观密码解锁。",
+  'auth.repair_device': "请使用完成密钥重置的设备登录。若已丢失，请联系管理员再次重置。",
   // Auth
   'app.name': 'PaperPhoneLite',
   'auth.login': '登录',

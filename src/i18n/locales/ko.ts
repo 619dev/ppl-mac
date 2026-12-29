@@ -1,4 +1,10 @@
 export const ko: Record<string, string> = {
+  'auth.repair_device': "재설정을 완료한 기기에서 로그인하세요. 기기를 분실했다면 관리자에게 다시 재설정을 요청하세요.",
+  'chat.group_attachment_limit': "암호화된 첨부 파일은 각각 최대 64 MiB입니다.",
+  'chat.open_encrypted_attachment': "암호화된 첨부 파일 열기",
+  'profile.presentation_unlock_reminder': "텍스트 모양이 잠겨 있습니다. 이곳에서 텍스트 모양 비밀번호를 입력하여 잠금을 해제하세요.",
+  'profile.presentation_reminder_close': "안내 닫기",
+  'profile.presentation_reminder_opt_out': "다시 표시하지 않기",
   'app.name': 'PaperPhoneLite', 'auth.login': '로그인', 'auth.register': '회원가입',
   'auth.username': '사용자명', 'auth.password': '비밀번호', 'auth.nickname': '닉네임',
   'auth.confirm_password': '비밀번호 확인', 'auth.has_account': '계정이 있으시면',

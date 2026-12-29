@@ -1,4 +1,10 @@
 export const de: Record<string, string> = {
+  'auth.repair_device': "Auf dem Gerät anmelden, das die Schlüssel erneuert hat. Bei Verlust die Administration um erneutes Zurücksetzen bitten.",
+  'chat.group_attachment_limit': "Pro verschlüsseltem Anhang sind bis zu 64 MiB möglich.",
+  'chat.open_encrypted_attachment': "Verschlüsselten Anhang öffnen",
+  'profile.presentation_unlock_reminder': "Die Textdarstellung ist gesperrt. Gib hier das Passwort für die Textdarstellung ein, um sie zu entsperren.",
+  'profile.presentation_reminder_close': "Hinweis schließen",
+  'profile.presentation_reminder_opt_out': "Nicht erneut erinnern",
   'app.name': 'PaperPhoneLite', 'auth.login': 'Anmelden', 'auth.register': 'Registrieren',
   'auth.username': 'Benutzername', 'auth.password': 'Passwort', 'auth.nickname': 'Spitzname',
   'auth.confirm_password': 'Passwort bestätigen', 'auth.has_account': 'Bereits ein Konto?',

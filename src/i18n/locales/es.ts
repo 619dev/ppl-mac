@@ -1,4 +1,10 @@
 export const es: Record<string, string> = {
+  'auth.repair_device': "Entra desde el dispositivo que completó el cambio. Si lo perdiste, solicita otro restablecimiento al administrador.",
+  'chat.group_attachment_limit': "Cada adjunto cifrado admite hasta 64 MiB.",
+  'chat.open_encrypted_attachment': "Abrir adjunto cifrado",
+  'profile.presentation_unlock_reminder': "La apariencia del texto está bloqueada. Introduce aquí su contraseña para desbloquearla.",
+  'profile.presentation_reminder_close': "Cerrar el aviso",
+  'profile.presentation_reminder_opt_out': "No volver a mostrar este aviso",
   'app.name': 'PaperPhoneLite', 'auth.login': 'Iniciar Sesión', 'auth.register': 'Registrarse',
   'auth.username': 'Nombre de usuario', 'auth.password': 'Contraseña', 'auth.nickname': 'Apodo',
   'auth.confirm_password': 'Confirmar contraseña', 'auth.has_account': '¿Ya tienes cuenta?',
